@@ -1,0 +1,138 @@
+{
+  "segmentation": {
+    "architecture": "EfficientNet-B0 + UNet",
+    "encoder": "efficientnet-b0",
+    "input_size": 512,
+    "best_epoch": 27,
+    "val_iou": 0.949,
+    "val_dice": 0.9736,
+    "val_precision": 0.9696,
+    "val_recall": 0.9781,
+    "total_params": 6251469,
+    "per_threshold": [
+      {
+        "threshold": 0.3,
+        "iou": 0.9466,
+        "dice": 0.9726,
+        "precision": 0.9596,
+        "recall": 0.986,
+        "f1": 0.9726
+      },
+      {
+        "threshold": 0.4,
+        "iou": 0.9484,
+        "dice": 0.9735,
+        "precision": 0.9645,
+        "recall": 0.9826,
+        "f1": 0.9735
+      },
+      {
+        "threshold": 0.5,
+        "iou": 0.9488,
+        "dice": 0.9737,
+        "precision": 0.9681,
+        "recall": 0.9794,
+        "f1": 0.9737
+      },
+      {
+        "threshold": 0.6,
+        "iou": 0.9485,
+        "dice": 0.9736,
+        "precision": 0.9713,
+        "recall": 0.9758,
+        "f1": 0.9736
+      },
+      {
+        "threshold": 0.7,
+        "iou": 0.9471,
+        "dice": 0.9729,
+        "precision": 0.9744,
+        "recall": 0.9714,
+        "f1": 0.9729
+      }
+    ],
+    "per_sequence": [
+      {
+        "sequence": "val8",
+        "iou": 0.9541,
+        "dice": 0.9765,
+        "precision": 0.9688,
+        "recall": 0.9843,
+        "frames": 75
+      },
+      {
+        "sequence": "val9",
+        "iou": 0.9522,
+        "dice": 0.9755,
+        "precision": 0.9699,
+        "recall": 0.9812,
+        "frames": 1
+      },
+      {
+        "sequence": "val10",
+        "iou": 0.9469,
+        "dice": 0.9727,
+        "precision": 0.9679,
+        "recall": 0.9776,
+        "frames": 300
+      },
+      {
+        "sequence": "MEAN",
+        "iou": 0.9511,
+        "dice": 0.9749,
+        "precision": 0.9689,
+        "recall": 0.981,
+        "frames": 376
+      }
+    ]
+  },
+  "tracking": {
+    "method": "SORT",
+    "mota": 0.6357,
+    "id_switches": 19
+  },
+  "cross_dataset": {
+    "dataset": "CholecT50",
+    "precision": 0.88,
+    "recall": 1.0,
+    "f1": 0.9361702127659575
+  },
+  "speed": {
+    "seg_fps": 39.91,
+    "full_pipeline_fps": 36.63,
+    "realtime_met": true,
+    "hardware": "NVIDIA Tesla T4"
+  },
+  "robustness": [
+    {
+      "challenge": "Clean (baseline)",
+      "iou": 0.9497,
+      "dice": 0.9742
+    },
+    {
+      "challenge": "Surgical Smoke",
+      "iou": 0.928,
+      "dice": 0.9627
+    },
+    {
+      "challenge": "Specular Reflections",
+      "iou": 0.9253,
+      "dice": 0.9612
+    },
+    {
+      "challenge": "Blood Occlusion",
+      "iou": 0.9452,
+      "dice": 0.9718
+    },
+    {
+      "challenge": "Low Lighting",
+      "iou": 0.8469,
+      "dice": 0.9171
+    },
+    {
+      "challenge": "Motion Blur",
+      "iou": 0.9292,
+      "dice": 0.9633
+    }
+  ]
+}

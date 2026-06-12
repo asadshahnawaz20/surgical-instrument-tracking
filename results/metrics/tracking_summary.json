@@ -1,0 +1,16 @@
+{
+  "tracker": "SORT",
+  "kalman_state_dim": 7,
+  "max_age": 5,
+  "min_hits": 2,
+  "iou_threshold": 0.3,
+  "seg_fps": 45.86,
+  "box_fps": 1292.46,
+  "track_fps": 1113.1,
+  "full_pipeline_fps": 42.44,
+  "mota": 0.6357,
+  "id_switches": 19,
+  "cholec_precision": 0.88,
+  "cholec_recall": 1.0,
+  "cholec_f1": 0.9361702127659575
+}

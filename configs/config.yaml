@@ -1,0 +1,33 @@
+# Model
+encoder: efficientnet-b0
+encoder_weights: imagenet
+in_channels: 3
+classes: 1
+
+# Training
+img_size: 512
+batch_size: 8
+num_epochs: 30
+learning_rate: 0.0003
+weight_decay: 0.0001
+early_stop_patience: 8
+
+# Normalization (computed from EndoVis 2017 training set)
+norm_mean: [0.472, 0.302, 0.341]
+norm_std:  [0.193, 0.168, 0.187]
+
+# Loss
+pos_weight: 6.07
+dice_weight: 0.5
+bce_weight: 0.5
+
+# Tracking (SORT)
+sort_max_age: 5
+sort_min_hits: 2
+sort_iou_threshold: 0.3
+sort_min_area: 200
+
+# Results
+best_val_iou: 0.9490
+best_val_dice: 0.9736
+full_pipeline_fps: 42.4
